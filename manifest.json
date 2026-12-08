@@ -1,0 +1,24 @@
+{
+"name": "Rona'nın Küçük Evreni",
+"short_name": "Küçük Evren",
+"description": "Biraz düzen, biraz yol, biraz sanat. Hepsi senin alanın.",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#fffaf1",
+"theme_color": "#263d59",
+"orientation": "portrait",
+"icons": [
+{
+"src": "./icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "./icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+ ]
+}
